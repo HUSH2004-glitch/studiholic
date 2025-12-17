@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Studiholic</string>
+    <string name="slogan">Simplify. Summarize. Succeed.</string>
+    <string name="hint_input">Paste text here (or logic to upload PDF)...</string>
+    <string name="btn_summarize">Summarize</string>
+    <string name="btn_explain">Explain</string>
+    <string name="menu_about">About Us</string>
+    <string name="summary_header">Summary</string>
+    <string name="explanation_header">Key Points</string>
+    <string name="about_desc">Studiholic is your AI study companion. We help you learn smarter, not harder.</string>
+</resources>

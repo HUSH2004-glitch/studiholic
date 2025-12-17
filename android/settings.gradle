@@ -1,0 +1,2 @@
+rootProject.name = "Studiholic"
+include ':app'
